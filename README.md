@@ -351,5 +351,27 @@ GitHub: https://github.com/Sasikiran1222
 
 ---
 
+## 🚀 Live Demo
+
+- **Frontend:** [FixMyCampus AI](https://fix-my-campus-ai.vercel.app)
+- **Backend:** [Render API](https://fixmycampus-ai.onrender.com)
+- **GitHub:** [Source Code](https://github.com/Sasikiran1222/FixMyCampus-AI)
+
+## 🌐 Deployment
+
+| Component | Platform |
+|-----------|----------|
+| Frontend | Vercel |
+| Backend | Render |
+| Database | MongoDB Atlas |
+| AI Integration | Google Gemini |
+| Image Storage | Cloudinary |
+| Email Service | Resend |
+
+> The backend is hosted on Render's free tier.
+> The first request may take longer due to cold start.
+
 FixMyCampus AI - Making campus complaint management
 smarter, simpler and more transparent.
+
+
